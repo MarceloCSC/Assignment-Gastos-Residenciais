@@ -1,0 +1,118 @@
+.relatorios-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.relatorios-title {
+  margin-bottom: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.relatorios-error {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--color-danger);
+  border-radius: 10px;
+  background-color: var(--color-danger-soft);
+  color: #fecaca;
+}
+
+.relatorios-message {
+  margin: 0;
+  color: var(--color-text-soft);
+}
+
+.relatorios-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.relatorios-toggle-button {
+  padding: 10px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.relatorios-toggle-button:hover {
+  border-color: var(--color-accent);
+  color: var(--color-heading);
+}
+
+.relatorios-toggle-button-active {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.relatorios-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.relatorios-section-title {
+  margin-bottom: 0;
+  font-size: 1.5rem;
+}
+
+.relatorios-table-wrapper {
+  overflow-x: auto;
+}
+
+.relatorios-table {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.relatorios-table th,
+.relatorios-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.relatorios-table th {
+  background-color: var(--color-surface-soft);
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.relatorios-table td {
+  color: var(--color-text);
+}
+
+.relatorios-table tbody tr:hover {
+  background-color: var(--color-surface-soft);
+}
+
+.relatorios-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.relatorios-total-geral {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.relatorios-total-geral p {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.relatorios-total-title {
+  margin-bottom: 4px;
+  font-size: 1.2rem;
+}

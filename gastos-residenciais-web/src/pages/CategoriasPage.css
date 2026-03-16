@@ -1,0 +1,110 @@
+.categorias-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.categorias-title {
+  margin-bottom: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.categorias-error {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--color-danger);
+  border-radius: 10px;
+  background-color: var(--color-danger-soft);
+  color: #fecaca;
+}
+
+.categorias-message {
+  margin: 0;
+  color: var(--color-text-soft);
+}
+
+.categorias-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.categorias-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.categorias-label {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.categorias-input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.categorias-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.categorias-submit-button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: 1px solid var(--color-accent);
+  border-radius: 10px;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.categorias-submit-button:hover {
+  filter: brightness(1.05);
+}
+
+.categorias-table-wrapper {
+  overflow-x: auto;
+}
+
+.categorias-table {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.categorias-table th,
+.categorias-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.categorias-table th {
+  background-color: var(--color-surface-soft);
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.categorias-table td {
+  color: var(--color-text);
+}
+
+.categorias-table tbody tr:hover {
+  background-color: var(--color-surface-soft);
+}
+
+.categorias-table tbody tr:last-child td {
+  border-bottom: none;
+}

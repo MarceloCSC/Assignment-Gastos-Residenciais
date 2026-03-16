@@ -1,0 +1,138 @@
+.pessoas-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pessoas-title {
+  margin-bottom: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.pessoas-error {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--color-danger);
+  border-radius: 10px;
+  background-color: var(--color-danger-soft);
+  color: #fecaca;
+}
+
+.pessoas-message {
+  margin: 0;
+  color: var(--color-text-soft);
+}
+
+.pessoas-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.pessoas-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pessoas-label {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.pessoas-input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.pessoas-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.pessoas-submit-button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: 1px solid var(--color-accent);
+  border-radius: 10px;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.pessoas-submit-button:hover {
+  filter: brightness(1.05);
+}
+
+.pessoas-table-wrapper {
+  overflow-x: auto;
+}
+
+.pessoas-table {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.pessoas-table th,
+.pessoas-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.pessoas-table th {
+  background-color: var(--color-surface-soft);
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.pessoas-table td {
+  color: var(--color-text);
+}
+
+.pessoas-table tbody tr:hover {
+  background-color: var(--color-surface-soft);
+}
+
+.pessoas-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pessoas-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.pessoas-action-button {
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  background-color: var(--color-surface-soft);
+  color: var(--color-text);
+}
+
+.pessoas-action-button:hover {
+  border-color: var(--color-accent);
+  color: var(--color-heading);
+}
+
+.pessoas-action-button-danger {
+  border-color: var(--color-danger-soft);
+  color: #fca5a5;
+}
+
+.pessoas-action-button-danger:hover {
+  border-color: var(--color-danger);
+  color: #fecaca;
+}

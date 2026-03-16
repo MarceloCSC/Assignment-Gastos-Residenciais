@@ -1,0 +1,110 @@
+.transacoes-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.transacoes-title {
+  margin-bottom: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.transacoes-error {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--color-danger);
+  border-radius: 10px;
+  background-color: var(--color-danger-soft);
+  color: #fecaca;
+}
+
+.transacoes-message {
+  margin: 0;
+  color: var(--color-text-soft);
+}
+
+.transacoes-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.transacoes-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transacoes-label {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.transacoes-input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.transacoes-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.transacoes-submit-button {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border: 1px solid var(--color-accent);
+  border-radius: 10px;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.transacoes-submit-button:hover {
+  filter: brightness(1.05);
+}
+
+.transacoes-table-wrapper {
+  overflow-x: auto;
+}
+
+.transacoes-table {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-surface);
+}
+
+.transacoes-table th,
+.transacoes-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.transacoes-table th {
+  background-color: var(--color-surface-soft);
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+.transacoes-table td {
+  color: var(--color-text);
+}
+
+.transacoes-table tbody tr:hover {
+  background-color: var(--color-surface-soft);
+}
+
+.transacoes-table tbody tr:last-child td {
+  border-bottom: none;
+}
